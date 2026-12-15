@@ -14,6 +14,6 @@ One MCP endpoint for the phones, browsers and desktops on your machines. Agents 
 
 Works with Claude Code, Claude, Codex, Gemini CLI, Cursor and other MCP clients.
 
-[Website](https://transmid.dev) · [Docs](https://transmid.dev/docs/) · [Downloads](https://github.com/barockok/transmid-releases/releases) · [Support](mailto:support@transmid.dev)
+[Website](https://transmid.dev) · [Docs](https://transmid.dev/docs/) · [Downloads](https://github.com/transmid-dev/transmid-relay-release/releases) · [Support](mailto:support@transmid.dev)
 
 Transmid cloud is in preview, by invitation.
